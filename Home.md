@@ -42,9 +42,10 @@ Each powerup is color coded as good or bad, take good and avoid bad.
 Level description is gonna be a json file following the format:
 
 ```json
-{
+{ 
+level:
   [
-    level1_name: {   // will be used as name of level in-game
+    {level1_name: {   // will be used as name of level in-game
       time: 160,     // total seconds for level, what happens if level is over while there is still a boss?
       enemies: [
         {id: "square",// type of enemy
@@ -60,10 +61,10 @@ Level description is gonna be a json file following the format:
       abilities: [
         // todo
       ]
-    },
-    level2_name: {
+    }},
+    {level2_name: {
       ..
-    },
+    }},
     ..
   ]
 }
