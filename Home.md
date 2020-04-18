@@ -43,26 +43,26 @@ Level description is gonna be a json file following the format:
 
 ```json
 { 
-level:
+"level":
   [
-    {level1_name: {   // will be used as name of level in-game
-      time: 160,     // total seconds for level, what happens if level is over while there is still a boss?
-      enemies: [
-        {id: "square",// type of enemy
-        start: 0,    // when to start spawning
-        end: 120,    // when to end spawning
-        rate: 1.5,   // once per 1.5 seconds OR..
-        total: 80,   // OR.. 80 enemies per time
+    {"level1_name": {   // will be used as name of level in-game
+      "time": 160,     // total seconds for level, what happens if level is over while there is still a boss?
+      "enemies": [
+        {"id": "square",// type of enemy
+        "start": 0,    // when to start spawning
+        "end": 120,    // when to end spawning
+        "rate": 1.5,   // once per 1.5 seconds OR..
+        "total": 80,   // OR.. 80 enemies per time
         }, ..
       ],
-      powerups: [
+      "powerups": [
         // todo
       ],
-      abilities: [
+      "abilities": [
         // todo
       ]
     }},
-    {level2_name: {
+    {"level2_name": {
       ..
     }},
     ..
