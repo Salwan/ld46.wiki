@@ -1,5 +1,11 @@
 # Design
 
+## Ideas
+
+* how about an ability that adds perpendicular extensions from paddles to be able to slap pieces away with the mouse. almost free to implement!
+
+## Game
+
 ### Enemy Types
 
 1. "square" aims at core at spawn, continues to aim in that direction, has a timed life so will expire and die if it stayed on screen for too long
