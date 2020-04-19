@@ -9,7 +9,7 @@
 ### Enemy Types
 
 1. "square" aims at core at spawn, continues to aim in that direction, has a timed life so will expire and die if it stayed on screen for too long
-2."triangle" aims at core at spawn and continuously adjust to aim at core, needs to be flicked hard enough for it to leave screen or impact corner or another enemy at sufficient force. Has a timed life too.
+2. "triangle" aims at core at spawn and continuously adjust to aim at core, needs to be flicked hard enough for it to leave screen or impact corner or another enemy at sufficient force. Has a timed life too.
 3. "circle" aims at core, faster than other enemies, constantly adjusts trajectory to act dodge (using circle random point function), if it impacts another piece fast enough, will split into two triangles! If it impacts the corners hard, it dies. No timed death!
 
 ### Bosses:
